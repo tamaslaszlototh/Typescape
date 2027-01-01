@@ -7,16 +7,16 @@
   <!-- Roslyn and MSBuild: kept in step; Dependabot updates them as one group.
        Microsoft.Build.Locator must not be added: it breaks the build (MSBL001) with Workspaces.MSBuild 5.x. -->
   <ItemGroup>
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.12.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.13.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.13.0" />
     <!-- The version Workspaces.MSBuild depends on: the packages.config restore reads the solution with it too. -->
     <PackageVersion Include="Microsoft.VisualStudio.SolutionPersistence" Version="1.0.52" />
   </ItemGroup>
 
   <!-- NuGet client libraries (packages.config restore). -->
   <ItemGroup>
-    <PackageVersion Include="NuGet.Packaging" Version="7.9.0" />
-    <PackageVersion Include="NuGet.Protocol" Version="7.9.0" />
+    <PackageVersion Include="NuGet.Packaging" Version="8.0.1" />
+    <PackageVersion Include="NuGet.Protocol" Version="8.0.1" />
   </ItemGroup>
 
   <!-- Transitive pins. NuGet.Packaging 7.x/8.x depends on System.Security.Cryptography.Pkcs 8.0.1
@@ -28,12 +28,12 @@
   <!-- CLI and build. -->
   <ItemGroup>
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="System.CommandLine" Version="2.0.15" />
+    <PackageVersion Include="System.CommandLine" Version="3.0.1" />
   </ItemGroup>
 
   <!-- Tests. -->
   <ItemGroup>
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
-    <PackageVersion Include="xunit.v3" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
   </ItemGroup>
 </Project>
